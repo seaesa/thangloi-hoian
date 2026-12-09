@@ -67,7 +67,7 @@ document.getElementById('lightboxOrder').addEventListener('click', () => {
 
 // Header shadow + mobile menu
 const header = document.querySelector('.header');
-const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
 onScroll();
 window.addEventListener('scroll', onScroll, { passive: true });
 
@@ -152,3 +152,19 @@ form.addEventListener('submit', e => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Hero banner slider (auto-advances every 6s, pauses on hover/focus, off for reduced motion)
+const slides = [...document.querySelectorAll('.hero__slide')];
+const dots = [...document.querySelectorAll('.hero__dots button')];
+let current = 0, timer = null;
+const show = n => {
+  current = (n + slides.length) % slides.length;
+  slides.forEach((s, i) => s.classList.toggle('is-active', i === current));
+  dots.forEach((d, i) => { d.classList.toggle('is-active', i === current); d.setAttribute('aria-current', i === current); });
+};
+const play = () => { if (!reduce) { clearInterval(timer); timer = setInterval(() => show(current + 1), 6000); } };
+dots.forEach((d, i) => d.addEventListener('click', () => { show(i); play(); }));
+const hero = document.querySelector('.hero');
+hero.addEventListener('mouseenter', () => clearInterval(timer));
+hero.addEventListener('mouseleave', play);
+show(0); play();

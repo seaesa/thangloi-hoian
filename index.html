@@ -3,11 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thang Loi · Silk, Tailoring & Hand Embroidery in Hoi An since 1996</title>
-  <meta name="description" content="Thang Loi, 92 Phan Chu Trinh, Hoi An. Silk making, tailor-made fashion within 6 hours and hand embroidered art since 1996.">
+  <title>Thang Loi Hoi An | Tailor-Made Silk Clothing & Hand Embroidery since 1996</title>
+  <meta name="description" content="Thang Loi, 92 Phan Chu Trinh, Hoi An: tailor-made silk clothing ready in 6 hours, áo dài, hand embroidered pictures and silk lanterns. Visit our silk workshop since 1996.">
+  <link rel="canonical" href="https://thangloi-hoian.com/">
+  <meta name="theme-color" content="#1c1714">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Thang Loi Hoi An">
+  <meta property="og:title" content="Thang Loi Hoi An | Tailor-Made Silk & Hand Embroidery since 1996">
+  <meta property="og:description" content="Tailor-made silk clothing in 6 hours, áo dài and hand embroidery in the heart of Hoi An.">
+  <meta property="og:url" content="https://thangloi-hoian.com/">
+  <meta property="og:image" content="https://thangloi-hoian.com/assets/img/hero-lantern-street.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Thang Loi",
+    "alternateName": "Thắng Lợi Hội An",
+    "description": "Tailor-made silk clothing, áo dài, hand embroidery and silk products in Hoi An since 1996.",
+    "url": "https://thangloi-hoian.com/",
+    "image": "https://thangloi-hoian.com/assets/img/hero-lantern-street.jpg",
+    "foundingDate": "1996",
+    "telephone": "+84-235-386-4610",
+    "faxNumber": "+84-235-386-2334",
+    "email": "thangloi@thangloi-hoian.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "92 Phan Chu Trinh",
+      "addressLocality": "Hoi An",
+      "addressRegion": "Quang Nam",
+      "addressCountry": "VN"
+    },
+    "sameAs": ["https://www.tripadvisor.co.uk/Attraction_Review-g298082-d5973247-Reviews-Thang_Loi-Hoi_An_Quang_Nam_Province.html"]
+  }
+  </script>
+
+  <link rel="preload" as="image" href="assets/img/hero-lantern-street.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,12 +51,9 @@
 
   <header class="header" id="top">
     <div class="container header__inner">
-      <a class="brand" href="#top" aria-label="Thang Loi, home">
-        <span class="brand__mark" aria-hidden="true">TL</span>
-        <span class="brand__text">
-          <span class="brand__name">Thắng Lợi</span>
-          <span class="brand__sub">Hoi An · since 1996</span>
-        </span>
+      <a class="brand" href="#top" aria-label="Thang Loi Hoi An, home">
+        <span class="brand__name">Thắng Lợi</span>
+        <span class="brand__sub">Hoi An · 1996</span>
       </a>
 
       <nav class="nav" id="nav" aria-label="Main">
@@ -29,7 +62,7 @@
         <a href="#tailoring">Tailoring</a>
         <a href="#collection">Collection</a>
         <a href="#visit">Visit</a>
-        <a class="btn btn--small nav__cta" href="#contact">Order a fitting</a>
+        <a class="btn btn--small nav__cta" href="#contact">Book a fitting</a>
       </nav>
 
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
@@ -39,136 +72,121 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__copy">
-          <p class="eyebrow reveal">Fine art handicraft · Manufacture · Export</p>
-          <h1 class="hero__title reveal">From silkworm<br>to <em>finished dress</em>,<br>in the heart of Hoi&nbsp;An.</h1>
-          <p class="hero__lead reveal">Since 1996, Thang Loi has made ready-made clothes, tailored fashion and hand embroidered pictures at 92 Phan Chu Trinh, a short walk from the old town.</p>
-          <div class="hero__actions reveal">
-            <a class="btn" href="#tailoring">Have something tailored</a>
-            <a class="btn btn--ghost" href="#visit">Plan a visit</a>
-          </div>
-        </div>
+    <!-- HERO BANNER + SLOGAN -->
+    <section class="hero" aria-label="Thang Loi Hoi An">
+      <div class="hero__slides">
+        <img class="hero__slide is-active" src="assets/img/hero-lantern-street.jpg" alt="Silk lanterns lighting up a street in Hoi An ancient town at dusk" fetchpriority="high">
+        <img class="hero__slide" src="assets/img/hero-japanese-bridge.jpg" alt="The Japanese Covered Bridge in Hoi An lit up at night" loading="lazy">
+        <img class="hero__slide" src="assets/img/hero-old-town.jpg" alt="Yellow merchant houses on a street corner in Hoi An old town" loading="lazy">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
 
-        <figure class="hero__media reveal">
-          <div class="arch">
-            <img src="assets/img/h11_l.jpg" alt="Thang Loi storefront on Phan Chu Trinh street, hung with red lanterns" width="220" height="330">
-          </div>
-          <figcaption class="hero__badge">
-            <strong>6 hrs</strong>
-            <span>from measuring<br>to your fitting</span>
-          </figcaption>
-        </figure>
+      <div class="container hero__content">
+        <p class="hero__kicker">Thang Loi · 92 Phan Chu Trinh, Hoi An</p>
+        <h1 class="hero__title">Hoi&nbsp;An tailor&#8209;made silk <br><em>&amp; hand embroidery</em> <br>since 1996</h1>
+        <p class="hero__lead">Choose your silk, get measured, and wear it the same day. Made to measure in about 6 hours by our experienced tailors.</p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="#tailoring">Get something tailored</a>
+          <a class="btn btn--outline-light" href="#visit">Visit the workshop</a>
+        </div>
       </div>
 
-      <div class="container">
-        <dl class="stats">
-          <div class="stat reveal"><dt>Founded</dt><dd data-count="1996">1996</dd></div>
-          <div class="stat reveal"><dt>Artisans & staff</dt><dd><span data-count="400">400</span>+</dd></div>
-          <div class="stat reveal"><dt>Tailor-made turnaround</dt><dd><span data-count="6">6</span> hours</dd></div>
-          <div class="stat reveal"><dt>Exporting to</dt><dd>FR · US · UK · ES · NO · JP</dd></div>
-        </dl>
+      <div class="container hero__foot">
+        <ol class="hero__dots" aria-label="Banner images">
+          <li><button class="is-active" data-slide="0"><span>01</span> Lantern streets</button></li>
+          <li><button data-slide="1"><span>02</span> Japanese Bridge</button></li>
+          <li><button data-slide="2"><span>03</span> Old town</button></li>
+        </ol>
+        <a class="hero__scroll" href="#about">Scroll</a>
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <span>Silk weaving</span><span>Tailoring</span><span>Hand embroidery</span><span>Silk lanterns</span><span>Áo dài</span><span>Mat weaving</span><span>Wood carving</span>
-        <span>Silk weaving</span><span>Tailoring</span><span>Hand embroidery</span><span>Silk lanterns</span><span>Áo dài</span><span>Mat weaving</span><span>Wood carving</span>
-      </div>
-    </div>
+    <!-- STATS STRIP -->
+    <section class="strip" aria-label="Thang Loi in numbers">
+      <dl class="container strip__grid">
+        <div><dt>Founded</dt><dd>1996</dd></div>
+        <div><dt>Artisans & staff</dt><dd><span data-count="400">400</span>+</dd></div>
+        <div><dt>Made to measure in</dt><dd><span data-count="6">6</span> hours</dd></div>
+        <div><dt>Clients from</dt><dd>FR · US · UK · ES · NO · JP</dd></div>
+      </dl>
+    </section>
 
     <!-- ABOUT -->
     <section class="section about" id="about">
       <div class="container about__grid">
-        <figure class="about__media reveal">
-          <img src="assets/img/h9_l.jpg" alt="Thang Loi staff in blue and pink áo dài welcoming visitors in the showroom" loading="lazy" width="400" height="267">
-          <figcaption>Our team in the showroom, 92 Phan Chu Trinh.</figcaption>
-        </figure>
         <div class="about__copy">
           <p class="eyebrow reveal">About Thang Loi</p>
-          <h2 class="h2 reveal">A family of 400 makers, open to every visitor.</h2>
-          <p class="reveal">We manufacture, trade and export ready-made clothes, tailored fashion and hand embroidered products. Over the years we have fulfilled export contracts for clients in France, America, England, Spain, Norway, Japan and beyond.</p>
-          <p class="reveal">Our workshop sits in the centre of town. Come and watch the traditional handicrafts our artisans still practise: sleeping mat weaving, lantern making, wood carving. These skills have been passed down through generations in Hoi An.</p>
-          <blockquote class="pull reveal">“Visitors welcome. It is our pleasure to welcome you, and our thanks in advance to tour organizations and their guests.”</blockquote>
+          <h2 class="h2 reveal">A Hoi An silk house where you can watch the work being done.</h2>
+          <p class="reveal">Since 1996 we have manufactured, traded and exported ready-made clothes, tailored fashion and hand embroidered products, for clients in France, America, England, Spain, Norway, Japan and beyond.</p>
+          <p class="reveal">Our workshop is in the centre of town. Walk in and see the traditional crafts our artisans still practise: sleeping mat weaving, lantern making and wood carving.</p>
+          <p class="about__sign reveal">Visitors and tour groups are always welcome.</p>
         </div>
+        <figure class="about__media reveal">
+          <img src="assets/img/ao-dai.jpg" alt="Woman in a white silk áo dài holding red roses" loading="lazy" width="971" height="1400">
+        </figure>
       </div>
     </section>
 
-    <!-- CRAFT / SILK JOURNEY -->
+    <!-- CRAFT -->
     <section class="section craft" id="craft">
       <div class="container">
         <header class="section__head">
           <p class="eyebrow reveal">The journey of silk</p>
           <h2 class="h2 reveal">Have you ever seen a silkworm spin its cocoon?</h2>
-          <p class="section__lead reveal">At Thang Loi you can follow the whole process of silk making, from breeding the silkworms to harvesting and weaving the silk.</p>
+          <p class="section__lead reveal">At Thang Loi you can follow the whole process of silk making, from breeding silkworms to harvesting and weaving the silk.</p>
         </header>
 
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step__no">01</span>
-            <h3>Breeding</h3>
-            <p>Silkworms are raised on mulberry leaves until they spin their cocoons.</p>
+        <ol class="craft__cards">
+          <li class="ccard reveal">
+            <div class="ccard__img"><img src="assets/img/silkworm-cocoons.jpg" alt="White silkworm cocoons" loading="lazy"></div>
+            <span class="ccard__no">01</span>
+            <h3>Silkworms & cocoons</h3>
+            <p>It starts with the silkworms and the cocoons they spin.</p>
           </li>
-          <li class="step reveal">
-            <span class="step__no">02</span>
-            <h3>Harvesting</h3>
-            <p>The cocoons are gathered and the fine thread is reeled off by hand.</p>
-          </li>
-          <li class="step reveal">
-            <span class="step__no">03</span>
+          <li class="ccard reveal">
+            <div class="ccard__img"><img src="assets/img/silk-weaving.jpg" alt="Weavers working at traditional silk looms" loading="lazy"></div>
+            <span class="ccard__no">02</span>
             <h3>Weaving</h3>
-            <p>Our looms turn the thread into silk cloth, as they have for generations.</p>
+            <p>The silk thread is harvested and woven into cloth on the loom.</p>
           </li>
-          <li class="step reveal">
-            <span class="step__no">04</span>
-            <h3>Making</h3>
-            <p>The silk becomes garments, embroidered pictures, handbags and lanterns.</p>
+          <li class="ccard reveal">
+            <div class="ccard__img"><img src="assets/img/sewing-machine.jpg" alt="Close-up of a sewing machine in a tailoring workshop" loading="lazy"></div>
+            <span class="ccard__no">03</span>
+            <h3>Tailoring</h3>
+            <p>Our tailors cut and sew garments to your measurements.</p>
+          </li>
+          <li class="ccard reveal">
+            <div class="ccard__img"><img src="assets/img/embroidery.jpg" alt="Vietnamese silk embroidery with a tree of life motif" loading="lazy"></div>
+            <span class="ccard__no">04</span>
+            <h3>Hand embroidery</h3>
+            <p>Pictures, table cloths and bed sheets embroidered by hand.</p>
           </li>
         </ol>
-
-        <div class="craft__gallery">
-          <figure class="reveal">
-            <img src="assets/img/khungcui.jpg" alt="Artisans at traditional wooden silk looms" loading="lazy" width="211" height="150">
-            <figcaption>Traditional looms in the workshop</figcaption>
-          </figure>
-          <figure class="reveal">
-            <img src="assets/img/h13_l.jpg" alt="Embroidery hall where artisans stitch pictures by hand at long tables" loading="lazy" width="400" height="267">
-            <figcaption>The embroidery hall</figcaption>
-          </figure>
-        </div>
       </div>
     </section>
 
     <!-- TAILORING -->
-    <section class="section tailoring" id="tailoring">
-      <div class="container tailoring__grid">
-        <div>
-          <p class="eyebrow reveal">Tailor-made</p>
-          <h2 class="h2 reveal">Your favourite fashion,<br>ready within 6 hours.</h2>
-          <p class="reveal">Choose from a wide range of beautiful, high-quality fabrics from Viet Nam and abroad, and our tailors will cut it to your measurements.</p>
-          <ul class="tags reveal" aria-label="What we make">
-            <li>Jackets</li><li>Trousers</li><li>Shirts</li><li>Kimonos</li><li>Blouses</li><li>Dresses</li><li>Skirts</li><li>Suits</li><li>Áo dài</li>
-          </ul>
-          <ul class="promises reveal">
-            <li><strong>Quality guaranteed</strong></li>
-            <li><strong>Reasonable price</strong></li>
-            <li><strong>Experienced tailors</strong></li>
-          </ul>
-        </div>
-
-        <ol class="process">
-          <li class="process__item reveal"><span>1</span><div><h3>Choose the fabric</h3><p>Fabrics from Viet Nam and abroad for men’s suits, women’s shirts, dresses and tops.</p></div></li>
-          <li class="process__item reveal"><span>2</span><div><h3>Get measured</h3><p>In the shop, or fill in our measurement form online and order from home.</p></div></li>
-          <li class="process__item reveal"><span>3</span><div><h3>Fitting</h3><p>Try it on a few hours later. We adjust until it fits the way you want.</p></div></li>
-          <li class="process__item reveal"><span>4</span><div><h3>Take it home</h3><p>Collect it, or we ship it. We also take individual and commercial orders.</p></div></li>
-        </ol>
-      </div>
-      <figure class="tailoring__band reveal">
-        <img src="assets/img/h12_l.jpg" alt="A customer choosing a dress with a Thang Loi tailor among rails of silk garments" loading="lazy" width="400" height="267">
+    <section class="tailoring" id="tailoring">
+      <figure class="tailoring__media">
+        <img src="assets/img/silk-fabrics.jpg" alt="Bolts of colourful embroidered silk fabric" loading="lazy">
       </figure>
+      <div class="tailoring__body">
+        <p class="eyebrow reveal">Tailor-made in Hoi An</p>
+        <h2 class="h2 reveal">Your favourite fashion, ready within 6 hours.</h2>
+        <p class="reveal">Pick from a wide variety of beautiful, high-quality fabrics from Viet Nam and other countries.</p>
+        <ul class="tags reveal" aria-label="What we make">
+          <li>Jackets</li><li>Trousers</li><li>Shirts</li><li>Kimonos</li><li>Blouses</li><li>Dresses</li><li>Skirts</li><li>Suits</li><li>Áo dài</li>
+        </ul>
+        <ol class="process">
+          <li class="reveal"><span>01</span><div><h3>Choose the fabric</h3><p>For men’s suits, women’s shirts, dresses, tops and suits.</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Get measured</h3><p>In the shop, or send us your measurements online.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Fitting</h3><p>Try it on and we adjust it until it fits.</p></div></li>
+          <li class="reveal"><span>04</span><div><h3>Take it home</h3><p>Individual and commercial orders welcome.</p></div></li>
+        </ol>
+        <ul class="promises reveal">
+          <li>Quality guaranteed</li><li>Reasonable price</li><li>Experienced tailors</li>
+        </ul>
+      </div>
     </section>
 
     <!-- COLLECTION -->
@@ -189,21 +207,21 @@
 
         <ul class="grid" id="productGrid"></ul>
 
-        <div class="categories reveal">
-          <div><h3>Man fashion</h3><p>Jacket · Trousers · Shirt</p></div>
-          <div><h3>Woman fashion</h3><p>Jacket · Dress · Top · Shirt · Coat · Trousers · Skirt · Suit</p></div>
-          <div><h3>Accessories</h3><p>Scarf · Tie · Silk handbags · Silk lanterns</p></div>
-          <div><h3>Hand embroidery</h3><p>Flowers · Portraits · Table cloths · Bed sheets</p></div>
+        <div class="categories">
+          <div class="reveal"><h3>Man fashion</h3><p>Jacket · Trousers · Shirt</p></div>
+          <div class="reveal"><h3>Woman fashion</h3><p>Jacket · Dress · Top · Shirt · Coat · Trousers · Skirt · Suit</p></div>
+          <div class="reveal"><h3>Accessories</h3><p>Scarf · Tie · Silk handbags · Silk lanterns</p></div>
+          <div class="reveal"><h3>Hand embroidery</h3><p>Flowers · Portraits · Table cloths · Bed sheets</p></div>
         </div>
       </div>
     </section>
 
-    <!-- EMBROIDERY QUOTE -->
-    <section class="embroidery">
-      <div class="container embroidery__inner">
-        <p class="eyebrow eyebrow--light reveal">Hand embroidery</p>
+    <!-- QUOTE BAND -->
+    <section class="band" aria-label="Hand embroidery">
+      <div class="container band__inner">
+        <p class="eyebrow eyebrow--light reveal">Hand embroidery from Hoi An</p>
         <blockquote class="reveal">“…the Hoi An of old through the images of everyday life, and so the beauty of our country, Vietnam…”</blockquote>
-        <p class="embroidery__note reveal">Embroidery is one of our main crafts. The skilled hands of the embroiderers of our ancient town keep the Vietnamese art of hand-made picture embroidery alive.</p>
+        <a class="btn btn--outline-light reveal" href="#contact">Order an embroidered picture</a>
       </div>
     </section>
 
@@ -211,21 +229,21 @@
     <section class="section visit" id="visit">
       <div class="container visit__grid">
         <figure class="visit__media reveal">
-          <img src="assets/img/h10_l.jpg" alt="Thang Loi courtyard and showroom lit up at dusk" loading="lazy" width="400" height="267">
+          <img src="assets/img/hoi-an-river.jpg" alt="Hoi An ancient town seen across the Thu Bon river" loading="lazy">
         </figure>
         <div class="visit__copy">
-          <p class="eyebrow reveal">Visit us</p>
+          <p class="eyebrow reveal">Visit us in Hoi An</p>
           <h2 class="h2 reveal">An ideal stop for visiting and shopping.</h2>
           <address class="reveal">
             <p><span>Address</span>92 Phan Chu Trinh St., Hoi An, Quang Nam, Viet Nam</p>
-            <p><span>Phone</span><a href="tel:+842353864610">+84 235 386 4610</a> · <a href="tel:+842353863896">+84 235 386 3896</a></p>
+            <p><span>Phone</span><a href="tel:+842353864610">+84 235 386 4610</a><br><a href="tel:+842353863896">+84 235 386 3896</a></p>
             <p><span>Fax</span>+84 235 386 2334</p>
             <p><span>Email</span><a href="mailto:thangloi@thangloi-hoian.com">thangloi@thangloi-hoian.com</a></p>
           </address>
           <div class="visit__actions reveal">
             <a class="btn" href="https://www.google.com/maps/search/?api=1&query=92+Phan+Chu+Trinh+Hoi+An" target="_blank" rel="noopener">Get directions</a>
             <a class="award" href="https://www.tripadvisor.co.uk/Attraction_Review-g298082-d5973247-Reviews-Thang_Loi-Hoi_An_Quang_Nam_Province.html" target="_blank" rel="noopener">
-              <img src="assets/img/ThangLoi.jpg" alt="" width="56" height="46">
+              <span class="award__seal" aria-hidden="true">★</span>
               <span><strong>TripAdvisor</strong>Certificate of Excellence 2015</span>
             </a>
           </div>
@@ -239,7 +257,7 @@
         <div>
           <p class="eyebrow reveal">Contact & orders</p>
           <h2 class="h2 reveal">Order online, or tell us what you have in mind.</h2>
-          <p class="reveal">Send us your request for a garment, an embroidered picture or a commercial order. We reply by email.</p>
+          <p class="reveal">A garment, an embroidered picture or a commercial order: send us your request and we reply by email.</p>
         </div>
         <form class="form reveal" id="contactForm" novalidate>
           <div class="field">
@@ -275,22 +293,22 @@
     <div class="container footer__grid">
       <div>
         <p class="footer__brand">Thắng Lợi</p>
-        <p>Fine art handicraft, manufacture & export company. Hoi An since 1996.</p>
+        <p>Fine art handicraft, manufacture & export company. Tailor-made silk and hand embroidery in Hoi An since 1996.</p>
       </div>
       <nav aria-label="Footer">
         <a href="#about">About</a><a href="#craft">Silk & craft</a><a href="#tailoring">Tailoring</a><a href="#collection">Collection</a><a href="#visit">Visit</a><a href="#contact">Contact</a>
       </nav>
-      <p class="footer__addr">92 Phan Chu Trinh St., Hoi An<br><a href="mailto:thangloi@thangloi-hoian.com">thangloi@thangloi-hoian.com</a></p>
+      <p class="footer__addr">92 Phan Chu Trinh St., Hoi An<br><a href="tel:+842353864610">+84 235 386 4610</a><br><a href="mailto:thangloi@thangloi-hoian.com">thangloi@thangloi-hoian.com</a></p>
     </div>
     <div class="container footer__base">
       <p>© <span id="year">2026</span> Thang Loi Company</p>
-      <a href="#top">Back to top ↑</a>
+      <a href="CREDITS.md">Photo credits (Wikimedia Commons, CC licenses)</a>
     </div>
   </footer>
 
   <dialog class="lightbox" id="lightbox" aria-label="Product preview">
     <button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button>
-    <img id="lightboxImg" alt="">
+    <img id="lightboxImg" src="assets/img/p1.jpg" alt="">
     <div class="lightbox__info">
       <p class="eyebrow" id="lightboxCode"></p>
       <h3 id="lightboxName"></h3>
