@@ -32,8 +32,8 @@ button{font:inherit;cursor:pointer}
 .logo__tag{font:12px var(--hel);letter-spacing:.32em;text-transform:uppercase;color:#6d6d6d;margin-top:6px}
 .top-right{display:flex;justify-content:flex-end;align-items:center;gap:16px;font-size:13px;color:#333}
 .top-right a:hover{color:var(--redcolor)}
-.langs a{font-weight:700;padding:0 4px}
-.langs a.is-active{color:var(--redcolor)}
+.langs span{font-weight:700;padding:0 4px;cursor:not-allowed;color:#999}
+.langs span.is-active{color:var(--redcolor)}
 .top-contact{border:1px solid #404040;padding:4px 12px}
 .navbar{position:relative;padding-top:8px;padding-bottom:8px}
 .nav{display:flex;justify-content:center;font:400 13px var(--display);text-transform:uppercase;letter-spacing:.04em;height:30px;align-items:center}
